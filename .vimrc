@@ -1,4 +1,9 @@
-syntax enable
+runtime! debian.vim
+
+if has("syntax")
+  syntax enable
+endif
+
 set nu
 set relativenumber
 set wildmenu             " visual autocomplete for command menu
@@ -10,6 +15,7 @@ set noshowmode
 set noshowcmd
 set tabstop=4
 set shiftwidth=4
+set term=screen-256color
 
 let g:netrw_banner = 0
 let g:netrw_liststyle = 3
