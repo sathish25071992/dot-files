@@ -25,17 +25,18 @@ let s:blue        = { "gui": "#61afef", "cterm": "75"  }
 let s:purple      = { "gui": "#c678dd", "cterm": "176" }
 let s:cyan        = { "gui": "#56b6c2", "cterm": "73"  }
 let s:white       = { "gui": "#dcdfe4", "cterm": "188" }
+let s:silver      = { "gui": "#c0c0c0", "cterm": "248" }
 let s:deepskyblue = { "gui": "#0087af", "cterm": "31"  }
-let s:yellow3     = { "gui": "#d7d700", "cterm": "184"  }
+let s:DarkOrange  = { "gui": "#af5f00", "cterm": "137"  }
 
-let s:fg          = s:white
+let s:fg          = s:silver
 let s:bg          = s:black
 
-let s:comment_fg  = { "gui": "#5c6370", "cterm": "241" }
+let s:comment_fg  = { "gui": "#5c6370", "cterm": "240" }
 let s:gutter_bg   = { "gui": "#282c34", "cterm": "none" }
-let s:gutter_fg   = { "gui": "#5c6370", "cterm": "241" }
+let s:gutter_fg   = { "gui": "#5c6370", "cterm": "240" }
 let s:current_fg   = { "gui": "#0087af", "cterm": "31" }
-let s:non_text    = { "gui": "#373C45", "cterm": "239" }
+let s:non_text    = { "gui": "#373C45", "cterm": "240" }
 
 let s:cursor_line = { "gui": "#313640", "cterm": "237" }
 let s:color_col   = { "gui": "#313640", "cterm": "237" }
@@ -44,7 +45,7 @@ let s:selection   = { "gui": "#474e5d", "cterm": "239" }
 let s:vertsplit   = { "gui": "#313640", "cterm": "237" }
 
 let s:keyword = { "gui": "#006da3", "cterm": "31" }
-let s:identifier = { "gui": "#afffff", "cterm": "159" }
+let s:identifier = { "gui": "#afffff", "cterm": "117" }
 let s:string = { "gui": "#af5f5f", "cterm": "131" }
 let s:diff_bg = { "gui": "#282c34", "cterm": "237" }
 let s:pmenu_bg = { "gui": "#303030", "cterm": "236" }
@@ -84,8 +85,8 @@ call s:h("DiffChange", s:yellow, s:diff_bg, "")
 call s:h("DiffDelete", s:red, s:diff_bg, "")
 call s:h("DiffText", s:deepskyblue, s:diff_bg, "")
 
-call s:h("IncSearch", s:bg, s:yellow, "")
-call s:h("Search", s:bg, s:yellow, "")
+call s:h("IncSearch", s:bg, s:DarkOrange, "")
+call s:h("Search", s:bg, s:DarkOrange, "")
 
 call s:h("ErrorMsg", s:fg, "", "")
 call s:h("ModeMsg", s:fg, "", "")
@@ -132,7 +133,7 @@ call s:h("WildMenu", s:fg, "", "")
 " See :help hl-Whitespace and :help hl-SpecialKey
 call s:h("Whitespace", s:non_text, "", "")
 call s:h("NonText", s:non_text, "", "")
-call s:h("Comment", s:comment_fg, "", "italic")
+call s:h("Comment", s:comment_fg, "", "")
 call s:h("Constant", s:cyan, "", "")
 call s:h("String", s:string, "", "")
 call s:h("Character", s:green, "", "")

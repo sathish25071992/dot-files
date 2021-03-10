@@ -1,0 +1,29 @@
+#!/bin/bash
+
+usage() {
+	echo "${0} <absolute-path>/default"
+}
+
+if [ $# -ne 1 ]; then
+	usage
+	exit -1
+fi
+
+repo_path=`realpath ${0}`
+script_name=`basename ${repo_path}`
+repo_path=`dirname ${repo_path}`
+
+echo ${repo_path}
+
+[ "$1" == "default" ] && update_path="${HOME}" || update_path=`realpath $1`
+
+if [ ! -d ${update_path} ]; then
+	echo "directory not present"
+	usage
+	exit -2
+fi
+
+echo "Updating the '${update_path}' path"
+
+rsync -av ${repo_path}/ ${update_path}/ --exclude=.git --exclude=${script_name}
+
