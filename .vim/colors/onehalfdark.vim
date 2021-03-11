@@ -51,6 +51,9 @@ let s:diff_bg = { "gui": "#282c34", "cterm": "237" }
 let s:pmenu_bg = { "gui": "#303030", "cterm": "236" }
 let s:pmenusel_bg = { "gui": "#006da3", "cterm": "31" }
 
+let s:errormsg_fg = { "gui": "#262626", "cterm": "235" }
+let s:errormsg_bg = { "gui": "#af5f5f", "cterm": "131" }
+
 function! s:h(group, fg, bg, attr)
   if type(a:fg) == type({})
     exec "hi " . a:group . " guifg=" . a:fg.gui . " ctermfg=" . a:fg.cterm
@@ -78,7 +81,7 @@ call s:h("CursorColumn", "", s:cursor_line, "")
 call s:h("CursorLine", "", s:cursor_line, "")
 
 call s:h("LineNr", s:gutter_fg, s:gutter_bg, "")
-call s:h("CursorLineNr", s:current_fg, s:gutter_bg, "")
+call s:h("CursorLineNr", s:current_fg, s:current_fg, "")
 
 call s:h("DiffAdd", s:green, s:diff_bg, "")
 call s:h("DiffChange", s:yellow, s:diff_bg, "")
@@ -88,7 +91,7 @@ call s:h("DiffText", s:deepskyblue, s:diff_bg, "")
 call s:h("IncSearch", s:bg, s:DarkOrange, "")
 call s:h("Search", s:bg, s:DarkOrange, "")
 
-call s:h("ErrorMsg", s:fg, "", "")
+call s:h("ErrorMsg", s:errormsg_fg, s:errormsg_bg, "")
 call s:h("ModeMsg", s:fg, "", "")
 call s:h("MoreMsg", s:fg, "", "")
 call s:h("WarningMsg", s:red, "", "")
