@@ -51,8 +51,13 @@ let s:diff_bg = { "gui": "#282c34", "cterm": "237" }
 let s:pmenu_bg = { "gui": "#303030", "cterm": "236" }
 let s:pmenusel_bg = { "gui": "#006da3", "cterm": "31" }
 
+let s:search_fg = { "gui": "#262626", "cterm": "235" }
+
 let s:errormsg_fg = { "gui": "#262626", "cterm": "235" }
 let s:errormsg_bg = { "gui": "#af5f5f", "cterm": "131" }
+
+let s:warnmsg_fg = { "gui": "#262626", "cterm": "235" }
+let s:warnmsg_bg = { "gui": "#d75f00", "cterm": "166" }
 
 function! s:h(group, fg, bg, attr)
   if type(a:fg) == type({})
@@ -88,13 +93,13 @@ call s:h("DiffChange", s:yellow, s:diff_bg, "")
 call s:h("DiffDelete", s:red, s:diff_bg, "")
 call s:h("DiffText", s:deepskyblue, s:diff_bg, "")
 
-call s:h("IncSearch", s:bg, s:DarkOrange, "")
-call s:h("Search", s:bg, s:DarkOrange, "")
+call s:h("IncSearch", s:search_fg, s:DarkOrange, "")
+call s:h("Search", s:search_fg, s:DarkOrange, "")
 
 call s:h("ErrorMsg", s:errormsg_fg, s:errormsg_bg, "")
 call s:h("ModeMsg", s:fg, "", "")
 call s:h("MoreMsg", s:fg, "", "")
-call s:h("WarningMsg", s:red, "", "")
+call s:h("WarningMsg", s:warnmsg_fg, s:DarkOrange, "")
 call s:h("Question", s:keyword, "", "")
 
 call s:h("Pmenu", s:fg, s:pmenu_bg, "")
