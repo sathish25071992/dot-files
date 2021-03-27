@@ -24,5 +24,5 @@ let g:netrw_liststyle = 3
 colorscheme onehalfdark
 
 hi VertSplit ctermbg=NONE
-set fillchars+=vert:│
+set fillchars+=vert:│,eob:\ 
 
