@@ -23,8 +23,6 @@ set shortmess+=F         " to get rid of the file name displayed in the command 
 let g:netrw_banner = 0
 let g:netrw_liststyle = 3
 
-colorscheme onehalfdark
-
 hi VertSplit ctermbg=NONE
 set fillchars+=vert:│,eob:\ 
 
@@ -85,4 +83,7 @@ hi User6 ctermfg=31 guifg=#4e4e4e
 " status bar colors
 au InsertEnter * hi User5 ctermbg=31
 au InsertLeave * hi User5 ctermbg=247
+
+set runtimepath+=$HOME/sathish/.vim/
+colorscheme onehalfdark
 
