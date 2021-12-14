@@ -126,6 +126,7 @@ export GIT_PS1_SHOWUPSTREAM="auto"
 export GIT_PS1_SHOWCOLORHINTS=1
 
 __bashprompt_constructor() {
+    echo -n -e "\a"
     local EXIT="$?"
 	PS1="\[\e[38;5;248m\]╭─ \u@\[$(tput sgr0)\]\[\e[38;5;31m\]\h\[$(tput sgr0)\] \[$(tput bold)\]\[\e[38;5;237m\]\w\[$(tput sgr0)\]\n\[\e[38;5;248m\]╰─"
 
