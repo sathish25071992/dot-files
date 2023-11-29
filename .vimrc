@@ -84,6 +84,6 @@ hi User6 ctermfg=31 guifg=#4e4e4e
 au InsertEnter * hi User5 ctermbg=31
 au InsertLeave * hi User5 ctermbg=247
 
-set runtimepath+=$HOME/sathish/.vim/
+set runtimepath+=$HOME/.vim/
 colorscheme onehalfdark
 
