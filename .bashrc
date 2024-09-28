@@ -148,3 +148,9 @@ export LS_COLORS
 alias vim="vim -u ${HOME}/.vimrc"
 alias tmux="tmux -u"
 
+#
+# Handle some erase key binding issue for some terminal emulators
+#
+
+stty erase "^?"
+stty werase "^W"
