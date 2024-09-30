@@ -126,16 +126,16 @@ export GIT_PS1_SHOWUPSTREAM="auto"
 export GIT_PS1_SHOWCOLORHINTS=1
 
 __bashprompt_constructor() {
-    echo -n -e "\a"
     local EXIT="$?"
-	PS1="\[\e[38;5;248m\]╭─ \u@\[$(tput sgr0)\]\[\e[38;5;31m\]\h\[$(tput sgr0)\] \[$(tput bold)\]\[\e[38;5;237m\]\w\[$(tput sgr0)\]\n\[\e[38;5;248m\]╰─"
+    echo -n -e "\a"
+    PS1="\[\e[38;5;248m\]╭─ \u@\[$(tput sgr0)\]\[\e[38;5;31m\]\h\[$(tput sgr0)\] \[$(tput bold)\]\[\e[38;5;237m\]\w\[$(tput sgr0)\]\n\[\e[38;5;248m\]╰─"
 
     if [ ${EXIT} -eq 0 ]; then
         local PromptColor=''
     else
         local PromptColor='\[\e[0;31m\]'
     fi
-	PS1+="${PromptColor} ${EXIT}\[$(tput bold)\]\[\e[38;5;31m\]$(__git_ps1 " (%s)")\[\e[38;5;248m\]${PromptColor} >\[$(tput sgr0)\]\[\e[38;5;248m\] "
+    PS1+="${PromptColor} ${EXIT}\[$(tput bold)\]\[\e[38;5;31m\]$(__git_ps1 " (%s)")\[\e[38;5;248m\]${PromptColor} >\[$(tput sgr0)\]\[\e[38;5;248m\] "
 }
 PROMPT_COMMAND=__bashprompt_constructor
 
